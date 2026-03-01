@@ -48,4 +48,9 @@ htmlcov/
 *.swp
 *.swo
 /dataset
+/notes
+/faiss.index
+/image_embeddings.npy
+/image_paths.npy
+/dataset_test
 .DS_Store

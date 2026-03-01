@@ -1,0 +1,6 @@
+tensorflow
+numpy
+tqdm
+faiss-cpu
+streamlit
+scikit-learn
